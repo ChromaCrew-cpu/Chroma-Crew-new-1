@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500" fill="none">
+  <rect width="400" height="500" fill="#111111"/>
+  <rect x="150" y="140" width="100" height="40" rx="4" fill="#1e1e1e"/>
+  <path d="M150 140 L130 180 L110 170 L90 220 L80 340 L320 340 L310 220 L290 170 L270 180 L250 140 Z" fill="#1a1a1a" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="200" y="390" text-anchor="middle" fill="#444" font-size="12" font-family="sans-serif">ChromaCrew</text>
+  <text x="200" y="410" text-anchor="middle" fill="#333" font-size="10" font-family="sans-serif">Product Image Coming Soon</text>
+</svg>
